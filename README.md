@@ -7,54 +7,59 @@
 <p align="center"><a href="https://github.com/jeremienunez/advanced-voice-agents-SDK#voice-agent-studio"><strong>Voice Agent SDK</strong></a> &nbsp;·&nbsp; <a href="https://github.com/jeremienunez/vo-ip-agent-conversationnel"><strong>VoIP</strong></a> &nbsp;·&nbsp; <a href="https://github.com/jeremienunez/vision-lab#prove-the-whole-flow"><strong>PerceptionLab</strong></a></p>
 
 <details>
-<summary>Read at your own pace</summary>
+<summary><strong>Read at your own pace</strong></summary>
 
-### Jérémie Nunez
+## Jérémie Nunez
 
-I build voice agents, phone systems and tools for training computer vision models.
+I build **voice agents**, **phone systems** and tools for training **computer vision models**.
 
-### How I Think About Technology
+### `00:14` From idea to system
 
-I am fascinated by the moment where an idea becomes a system — where abstract thinking turns into something useful, scalable, and alive.
+> I am fascinated by the moment where an idea becomes a system — where abstract thinking turns into something useful, scalable, and alive.
 
-### Artificial Intelligence
+### `00:34` AI & reasoning
 
-I am deeply interested in how intelligent systems can help people think better, build faster, and interact with technology in more natural ways. I like exploring how AI systems can reason, assist, automate, explain, and collaborate with humans.
+I am deeply interested in how intelligent systems can help people think better, build faster, and interact with technology in more natural ways.
 
-### Human Reasoning
+I like exploring how AI systems can reason, assist, automate, explain, and collaborate with humans.
 
-How do people make decisions? How can software reduce cognitive load? How can AI help humans think more clearly?
+**Three questions I keep asking**
 
-### Software Architecture
+- How do people make decisions?
+- How can software reduce cognitive load?
+- How can AI help humans think more clearly?
 
-Good architecture feels almost invisible. When it is done well, the product feels simple, even if the system behind it is complex.
+### `01:00` Architecture & ML
 
-### Machine Learning
+**Good architecture feels almost invisible.** When it is done well, the product feels simple, even if the system behind it is complex.
 
 I am interested in machine learning as a bridge between data, behavior, and intelligence.
 
-### Voice & Natural Interfaces
+### `01:20` Voice interfaces
 
 I am interested in voice interfaces, conversational agents, and systems that feel closer to human interaction.
 
-### Systems That Create Leverage
+I am drawn to tools that **multiply what a person can do**. They save time, clarify decisions, and turn knowledge into action.
 
-I am drawn to tools that multiply what a person can do. They save time, clarify decisions, and turn knowledge into action.
+## Selected projects
 
-### Selected projects
+| Project | Try it |
+| :--- | :--- |
+| [**Voice Agent SDK**](https://github.com/jeremienunez/advanced-voice-agents-SDK#voice-agent-studio)<br>*Alpha* | Review tool calls in a live transcript and approve pending actions. |
+| [**VoIP platform**](https://github.com/jeremienunez/vo-ip-agent-conversationnel)<br>*In development* | Place a SIP call and trace the audio through a Rust RTP relay. |
+| [**PerceptionLab**](https://github.com/jeremienunez/vision-lab#prove-the-whole-flow) | Compare size, latency and `mAP50` across three ONNX exports. |
 
-- **[Voice Agent SDK](https://github.com/jeremienunez/advanced-voice-agents-SDK#voice-agent-studio)** · Follow a live transcript alongside the agent’s tool calls. Inspect the arguments of a pending action before you approve it. *Alpha.*
-- **[VoIP platform](https://github.com/jeremienunez/vo-ip-agent-conversationnel)** · A telephone exchange in Rust. It registers phones over SIP, routes calls and relays audio over RTP. *In development.*
-- **[PerceptionLab](https://github.com/jeremienunez/vision-lab#prove-the-whole-flow)** · Freeze a dataset version, train a detector and compare the size, latency and accuracy of three ONNX exports.
+## Inside the portrait
 
-### Inside the portrait
+I used a generated side view to estimate depth from a single portrait. As the face splits, the characters gather in the space between the two profiles and form words.
 
-Some of the lighter parts of my face are drawn with the letters of my name. Open the [plain text portrait](./portrait.txt) in a monospaced font or search it from a terminal.
+To keep the cheeks from flickering, the renderer holds each character in place through small changes in light.
+
+You can find my name **six times** in the [plain text portrait](./portrait.txt#L26). The first match is on line 26.
 
 ```sh
-grep -n 'JEREMIENUNEZ' portrait.txt
+name=JEREMIENUNEZ
+grep -no "$name" portrait.txt
 ```
-
-I started with a portrait and generated a side view to estimate the shape of my face. As the two halves turn, the characters between them regroup to spell out the words. When a cheek moves only slightly, the renderer holds on to the same characters to keep them from flickering.
 
 </details>
