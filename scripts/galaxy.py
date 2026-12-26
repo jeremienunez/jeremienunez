@@ -118,7 +118,7 @@ def code(tech):
 
 
 def svg(w, h, title, body):
-    return (f'<svg id="still" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" '
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" '
             f'width="{w}" height="{h}" font-family="{FONT}" text-anchor="middle">\n'
             f'<title>{escape(title)}</title>\n{body}\n</svg>\n')
 
@@ -205,7 +205,7 @@ def globe(r, tint, seed, step=5.1):
             f'xml:space="preserve">{"".join(rows)}</g>')
 
 
-def orbit(tech, tint, a, angle, seed):
+def orbit(tech, tint, a, angle, seed, still):
     """Project a circular orbit into an ellipse. Undo both rotations on the type."""
     rng = random.Random(seed)
     # All labels are outside the silhouette or in front at the still frame.
@@ -215,24 +215,29 @@ def orbit(tech, tint, a, angle, seed):
     b = round(squash * a, 2)
     moons = []
     for i, lang in enumerate(tech):
-        delay = -period * ((phase + i / len(tech)) % 1)
+        turn = (phase + i / len(tech)) % 1
+        if still:
+            theta = math.tau * turn
+            pose = f'transform="translate({a*math.cos(theta):.3f} {a*math.sin(theta):.3f})"'
+        else:
+            pose = f'class="moon" style="animation-delay:{-period*turn:.3f}s"'
+
         sigil = escape(code(lang))
         size = 14 if len(sigil) <= 2 else 13
-        moons.append(f'<g class="moon" style="animation-delay:{delay:.3f}s">'
+        moons.append(f'<g {pose}>'
                      f'<g transform="scale(1 {1/squash:.5f}) rotate({-angle})">'
                      f'<circle r="17" fill="#080d19" stroke="{tint}" stroke-width="1.25"/>'
                      f'<text y="4.8" font-size="{size}" font-weight="bold" fill="{tint}">'
                      f'{sigil}</text></g></g>')
-    defs = f"""<style>
+    css = "" if still else f"""<style>
 @keyframes travel {{
  from {{transform:rotate(0turn) translateX({a}px) rotate(0turn)}}
  to {{transform:rotate(1turn) translateX({a}px) rotate(-1turn)}}
 }}
 .moon{{animation:travel {period}s linear infinite}}
-svg:target .moon{{animation-play-state:paused}}
 @media(prefers-reduced-motion:reduce){{.moon{{animation-play-state:paused}}}}
-</style>
-<defs>
+</style>"""
+    defs = css + """<defs>
 <clipPath id="back"><rect x="-300" y="-240" width="600" height="240"/></clipPath>
 <clipPath id="front"><rect x="-300" width="600" height="240"/></clipPath>
 </defs>"""
@@ -252,7 +257,7 @@ def title_of(repo):
     return f'{repo["name"]} · {repo["commits"]} {unit} in {DAYS} days · {stack}'
 
 
-def tile(repo, index, x, y, w, h):
+def tile(repo, index, x, y, w, h, still=False):
     n = index % len(PALETTE)
     tint = PALETTE[n]
     name = repo["name"]
@@ -270,7 +275,7 @@ def tile(repo, index, x, y, w, h):
     if n == 6:
         cy = h//2 - 15
     aura = min(round(radius * 1.47), cy-2, w-cx-1, cx-1)
-    back, front = orbit(repo["tech"], tint, a, angle, name)
+    back, front = orbit(repo["tech"], tint, a, angle, name, still)
     name_text = escape(label(name))
     active = repo['commits']
     count = f'  +{active}' if active else ''
@@ -361,9 +366,12 @@ def chart(repos, files):
             name = repo["name"]
             fn = f"planet-{name}.svg"
             files[fn] = tile(repo, i, x, y, w, h)
+            # An SVG fragment can be lost when GitHub redirects the raw asset.
+            fixed = f"still-{name}.svg"
+            files[fixed] = tile(repo, i, x, y, w, h, still=True)
             title = escape(title_of(repo))
             links.append(f'<a href="https://github.com/{OWNER}/{name}"><picture>'
-                         f'<source media="(prefers-reduced-motion: reduce)" srcset="./galaxy/{fn}#still">'
+                         f'<source media="(prefers-reduced-motion: reduce)" srcset="./galaxy/{fixed}">'
                          f'<img src="./galaxy/{fn}" width="{w//10}%" align="middle" '
                          f'alt="{title}" title="{title}"></picture></a>')
         lines.append("".join(links))
@@ -435,7 +443,8 @@ def update(repos):
     for name, content in files.items():
         (out / name).write_text(content, encoding="utf-8")
     previous = current.split(START)[1].split(END)[0]
-    for name in set(re.findall(r'src="[.]/galaxy/(planet-[a-zA-Z0-9._-]+[.]svg)"', previous)) - files.keys():
+    old = re.findall(r'src(?:set)?="[.]/galaxy/((?:planet|still)-[a-zA-Z0-9._-]+[.]svg)"', previous)
+    for name in set(old) - files.keys():
         (out / name).unlink(missing_ok=True)
     if current != result:
         page.write_text(result, encoding="utf-8")
