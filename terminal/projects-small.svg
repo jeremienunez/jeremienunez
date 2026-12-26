@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="46" viewBox="0 0 344 46">
+  <title>$ explore projects</title>
+  <rect x=".5" y=".5" width="343" height="45" rx="7" fill="#0c1015" stroke="#303841"/>
+  <g font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace">
+    <text x="14" y="29" font-size="15" fill="#f6f7fa" font-weight="600"><tspan fill="#d7ff70">jn</tspan><tspan fill="#9ea6b1">:~</tspan><tspan fill="#d7ff70">$</tspan> explore projects</text>
+
+  </g>
+  <g transform="translate(307 13) scale(.83)" fill="none" stroke="#d7ff70" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6a2 2 0 0 1 2-2h6l2 3h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Z"/><path d="M2 10h20"/></g>
+</svg>

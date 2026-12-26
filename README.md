@@ -117,3 +117,89 @@ grep -no "$name" portrait.txt
   </tr>
 </table>
 <br clear="all">
+
+## ⌨️ Terminal
+
+Select a command to see its output.
+
+<details>
+<summary><picture><source media="(max-width: 640px)" srcset="./terminal/whoami-small.svg"><img src="./terminal/whoami.svg" width="93%" align="middle" alt="$ whoami"></picture></summary>
+
+**Jérémie Nunez** · Rust, Python and TypeScript
+
+I build voice agents, phone systems and tools for training computer vision models. I’m particularly interested in how software can help people think more clearly.
+
+</details>
+
+<details>
+<summary><picture><source media="(max-width: 640px)" srcset="./terminal/projects-small.svg"><img src="./terminal/projects.svg" width="93%" align="middle" alt="$ explore projects"></picture></summary>
+
+- [**Voice Agent SDK**](https://github.com/jeremienunez/advanced-voice-agents-SDK#voice-agent-studio) — Follow a voice agent’s tool calls as you talk to it.
+- [**VoIP platform**](https://github.com/jeremienunez/vo-ip-agent-conversationnel#architecture) — Trace a call through a Rust telephone exchange.
+- [**PerceptionLab**](https://github.com/jeremienunez/vision-lab#prove-the-whole-flow) — Go from a dataset to a trained detector and three ONNX exports.
+- [**TacosGPU**](https://github.com/jeremienunez/tacosGPU#status) — Explore an experimental Rust inference engine for small language models.
+
+</details>
+
+<details>
+<summary><picture><source media="(max-width: 640px)" srcset="./terminal/neuron-small.svg"><img src="./terminal/neuron.svg" width="93%" align="middle" alt="$ inspect neural-network"></picture></summary>
+
+**One neuron, three inputs.** What will it output?
+
+```text
+inputs    [ 2, -1,  3 ]
+weights   [ 1,  2, -1 ]
+bias      +1
+```
+
+Multiply each input by its weight, add the results and the bias, then apply `ReLU(x) = max(0, x)`.
+
+<details>
+<summary><kbd>predict -2</kbd></summary>
+
+You found the weighted sum including the bias. One step remains. What does ReLU do to a negative number?
+
+</details>
+
+<details>
+<summary><kbd>predict 0</kbd></summary>
+
+**Correct.** The sum is `2 − 2 − 3 + 1 = −2`. ReLU takes the larger of zero and −2, so the neuron outputs `0`.
+
+</details>
+
+</details>
+
+<details>
+<summary><picture><source media="(max-width: 640px)" srcset="./terminal/secret-small.svg"><img src="./terminal/secret.svg" width="93%" align="middle" alt="$ unlock secret"></picture></summary>
+
+**Six signatures. Two hidden words.** Each line of my [ASCII portrait](./portrait.txt) that contains my name carries a pair of letters. Read each column from top to bottom.
+
+```sh
+name=JEREMIENUNEZ
+grep "$name" portrait.txt |
+  cut -c110-111
+```
+
+<details>
+<summary><kbd>Show the letters</kbd></summary>
+
+```text
+LS
+II
+SL
+TE
+EN
+NT
+```
+
+</details>
+
+<details>
+<summary><kbd>Reveal the answer</kbd></summary>
+
+**LISTEN** and **SILENT** use the same six letters. Sometimes the best thing a voice agent can do is let you finish.
+
+</details>
+
+</details>
