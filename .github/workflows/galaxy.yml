@@ -1,0 +1,36 @@
+name: Refresh project galaxy
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-galaxy
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'jeremienunez/jeremienunez' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - name: Read public repositories and draw the sky
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/galaxy.py
+      - name: Publish changes to the galaxy
+        run: |
+          git add -A -- README.md 'galaxy/*.svg'
+          if git diff --cached --quiet; then
+            echo "The sky is unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh the ASCII project galaxy"
+          git push origin HEAD:main
