@@ -63,3 +63,57 @@ grep -no "$name" portrait.txt
 ```
 
 </details>
+
+## 🛠️ Technical Arsenal
+
+<table align="left">
+  <tr>
+    <td align="center" valign="middle" width="50%">
+      <h4>🌐 Frontend</h4>
+      <a href="https://github.com/jeremienunez/echotrack-frontend"><img src="https://skillicons.dev/icons?i=react" alt="React" title="React" width="30%"></a>
+      <a href="https://github.com/jeremienunez/thalamus-usecase-ssa-/tree/main/apps/console"><img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" width="30%"></a>
+      <a href="https://github.com/jeremienunez/echotrack-frontend/tree/main/src"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="30%"></a><br>
+      <a href="https://github.com/jeremienunez/golddy/tree/main/client"><img src="https://skillicons.dev/icons?i=vue" alt="Vue.js" title="Vue.js" width="30%"></a>
+      <a href="https://github.com/jeremienunez/echotrack-frontend/blob/main/index.html"><img src="https://skillicons.dev/icons?i=html" alt="HTML5" title="HTML5" width="30%"></a>
+      <a href="https://github.com/jeremienunez/echotrack-frontend/tree/main/src/styles"><img src="https://skillicons.dev/icons?i=css" alt="CSS" title="CSS" width="30%"></a><br>
+      <a href="https://github.com/jeremienunez/echotrack-frontend/blob/main/tailwind.config.js"><img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" title="Tailwind CSS" width="30%"></a>
+      <a href="https://github.com/jeremienunez/advanced-voice-agents-SDK/blob/main/starters/voip-rtc/vite.config.ts"><img src="https://skillicons.dev/icons?i=vite" alt="Vite" title="Vite" width="30%"></a>
+      <a href="https://github.com/jeremienunez/thalamus-usecase-ssa-/tree/main/apps/console"><img src="https://skillicons.dev/icons?i=threejs" alt="Three.js" title="Three.js" width="30%"></a>
+    </td>
+    <td align="center" valign="middle" width="50%">
+      <h4>⚙️ Backend &amp; DB</h4>
+      <a href="https://github.com/jeremienunez/echo-track-backend"><img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" title="Node.js" width="30%"></a>
+      <a href="https://github.com/jeremienunez/echo-track-backend/blob/main/src/app.module.ts"><img src="https://skillicons.dev/icons?i=nestjs" alt="NestJS" title="NestJS" width="30%"></a>
+      <a href="https://github.com/jeremienunez/agent_loop"><img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" title="FastAPI" width="30%"></a><br>
+      <a href="https://github.com/jeremienunez/vision-lab#architecture"><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" title="PostgreSQL" width="30%"></a>
+      <a href="https://github.com/jeremienunez/thalamus-usecase-ssa-"><img src="https://skillicons.dev/icons?i=redis" alt="Redis" title="Redis" width="30%"></a>
+      <a href="https://github.com/jeremienunez/advanced-voice-agents-SDK#quick-start"><img src="https://skillicons.dev/icons?i=bun" alt="Bun" title="Bun" width="30%"></a>
+    </td>
+  </tr>
+</table>
+<table align="left">
+  <tr>
+    <td align="center" valign="middle" width="50%">
+      <h4>👁️ Systems &amp; AI</h4>
+      <a href="https://github.com/jeremienunez/tacosGPU"><img src="https://skillicons.dev/icons?i=rust" alt="Rust" title="Rust" width="30%"></a>
+      <a href="https://github.com/jeremienunez/tacosGPU/blob/main/reference/reference_run.cpp"><img src="https://skillicons.dev/icons?i=cpp" alt="C++" title="C++" width="30%"></a>
+      <a href="https://github.com/jeremienunez/tacosGPU/blob/main/reference/CMakeLists.txt"><img src="https://skillicons.dev/icons?i=cmake" alt="CMake" title="CMake" width="30%"></a><br>
+      <a href="https://github.com/jeremienunez/agent-classifier"><img src="https://skillicons.dev/icons?i=py" alt="Python" title="Python" width="30%"></a>
+      <a href="https://github.com/jeremienunez/vision-lab/tree/main/worker"><img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch" title="PyTorch" width="30%"></a>
+      <a href="https://github.com/jeremienunez/agent-classifier/blob/main/requirements.txt"><img src="https://skillicons.dev/icons?i=sklearn" alt="scikit-learn" title="scikit-learn" width="30%"></a>
+    </td>
+    <td align="center" valign="middle" width="50%">
+      <h4>🔧 DevOps &amp; Tools</h4>
+      <a href="https://github.com/jeremienunez/vo-ip-agent-conversationnel#with-docker"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" title="Docker" width="30%"></a>
+      <a href="https://github.com/jeremienunez/agent_loop/tree/main/infrastructure/terraform"><img src="https://skillicons.dev/icons?i=terraform" alt="Terraform" title="Terraform" width="30%"></a>
+      <a href="https://github.com/jeremienunez/jeremienunez/commits/main/"><img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" width="30%"></a><br>
+      <a href="https://github.com/jeremienunez/jeremienunez"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="30%"></a>
+      <a href="https://github.com/jeremienunez/tacosGPU#status"><img src="https://skillicons.dev/icons?i=linux" alt="Linux" title="Linux" width="30%"></a>
+      <a href="https://github.com/jeremienunez/vo-ip-agent-conversationnel/tree/main/config/grafana"><img src="https://skillicons.dev/icons?i=grafana" alt="Grafana" title="Grafana" width="30%"></a><br>
+      <a href="https://github.com/jeremienunez/tacosGPU/actions"><img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" title="GitHub Actions" width="30%"></a>
+      <a href="https://github.com/jeremienunez/vo-ip-agent-conversationnel/tree/main/config/prometheus"><img src="https://skillicons.dev/icons?i=prometheus" alt="Prometheus" title="Prometheus" width="30%"></a>
+      <a href="https://github.com/jeremienunez/vo-ip-agent-conversationnel/blob/main/scripts/smoke-test.sh"><img src="https://skillicons.dev/icons?i=bash" alt="Bash" title="Bash" width="30%"></a>
+    </td>
+  </tr>
+</table>
+<br clear="all">
