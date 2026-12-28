@@ -233,7 +233,7 @@ The [daily refresh](./.github/workflows/galaxy.yml) counts my commits on each de
 | [Intention](https://github.com/jeremienunez/intention1.0)<br>5 commits | Jupyter Notebook · Python · Jinja |
 | [Thalamus](https://github.com/jeremienunez/thalamus-usecase-ssa-)<br>11 commits | TypeScript · PLpgSQL · JavaScript |
 | [golddy](https://github.com/jeremienunez/golddy)<br>5 commits | Python · TypeScript · Vue |
-| [tacosGPU](https://github.com/jeremienunez/tacosGPU)<br>354 commits | Python · Rust · Gherkin |
+| [tacosGPU](https://github.com/jeremienunez/tacosGPU)<br>571 commits | Rust · Python · JavaScript |
 | [Profile](https://github.com/jeremienunez/jeremienunez)<br>10 commits | Markdown · SVG · Python |
 | [Echo / UI](https://github.com/jeremienunez/echotrack-frontend)<br>11 commits | JavaScript · CSS · HTML |
 | [Echo / API](https://github.com/jeremienunez/echo-track-backend)<br>8 commits | TypeScript · JavaScript · Procfile |
